@@ -7,7 +7,7 @@ body {
 header {
     position: relative;
     height: 200px;
-    background-image: url("images/bgsky3.jpg");
+    background-image: url("Images/bgsky3.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     color: darkblue;
